@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ellie 🐸</h1>
 <h3 align="center">An aspiring SOC analyst. Has solid background in biology. Love anything related to technology and engineering.</h3>
 
-- 🔭 I’m currently working on: **a SOC internship**
+- 🔭 I’m currently working on: **a Threat Hunting and Vulnerability Management internship**
 
 - 🌱 I’m currently learning: **C, SOC skills, hardware**
 
